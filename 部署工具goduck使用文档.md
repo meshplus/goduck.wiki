@@ -13,7 +13,6 @@ git clone git@github.com:meshplus/goduck
 cd goduck
 sudo make install
 ```
-![image](https://note.youdao.com/favicon.ico)
 
 ## 1.3 初始化
 
